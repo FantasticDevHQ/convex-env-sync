@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.9](https://github.com/FantasticDevHQ/convex-env-sync/compare/v0.1.8...v0.1.9) (2026-12-12)
+
+
+### Continuous Integration
+
+* **security:** OSS-82 harden contributor workflow ownership ([#31](https://github.com/FantasticDevHQ/convex-env-sync/issues/31)) ([93d2cab](https://github.com/FantasticDevHQ/convex-env-sync/commit/93d2cabff71fec985f7a722999acee2294fd0121))
+* **security:** OSS-88 validate metadata from protected default code ([#33](https://github.com/FantasticDevHQ/convex-env-sync/issues/33)) ([e834eb8](https://github.com/FantasticDevHQ/convex-env-sync/commit/e834eb83d9c0b61a77caf9befb083bbe9a6f8c2e))
+* **security:** OSS-99 isolate release App credentials ([#34](https://github.com/FantasticDevHQ/convex-env-sync/issues/34)) ([3994567](https://github.com/FantasticDevHQ/convex-env-sync/commit/3994567fa08b6da46fbc82c5497aefd25d1d0dfd))
+
 ## [0.1.8](https://github.com/FantasticDevHQ/convex-env-sync/compare/v0.1.7...v0.1.8) (2026-11-28)
 
 
