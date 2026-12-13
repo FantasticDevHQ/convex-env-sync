@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.10](https://github.com/FantasticDevHQ/convex-env-sync/compare/v0.1.9...v0.1.10) (2026-12-13)
+
+
+### Continuous Integration
+
+* **security:** OSS-107 add read-only release credential verification ([#35](https://github.com/FantasticDevHQ/convex-env-sync/issues/35)) ([24b512d](https://github.com/FantasticDevHQ/convex-env-sync/commit/24b512da65abf8d04ed51c823102bd9e1b8e3929))
+
 ## [0.1.9](https://github.com/FantasticDevHQ/convex-env-sync/compare/v0.1.8...v0.1.9) (2026-12-12)
 
 
