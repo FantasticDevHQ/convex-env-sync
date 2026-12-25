@@ -167,21 +167,21 @@ importers:
   .:
     dependencies:
       '@distilled.cloud/convex':
-        specifier: 1.0.0-rc.20
-        version: 1.0.0-rc.20(effect@4.1.4)
+        specifier: 1.0.0-rc.24
+        version: 1.0.0-rc.24(effect@4.2.1)
       '@distilled.cloud/doppler':
-        specifier: 1.0.0-rc.20
-        version: 1.0.0-rc.20(effect@4.1.4)
+        specifier: 1.0.0-rc.24
+        version: 1.0.0-rc.24(effect@4.2.1)
       effect:
-        specifier: 4.1.4
-        version: 4.1.4
+        specifier: 4.2.1
+        version: 4.2.1
     devDependencies:
       '@effect/platform-node':
         specifier: 4.1.4
-        version: 4.1.4(effect@4.1.4)(redis@6.3.1)
+        version: 4.1.4(effect@4.2.1)(redis@6.3.1)
       alchemy:
         specifier: 2.0.0-beta.87
-        version: 2.0.0-beta.87(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.3.1))(effect@4.1.4)(ws@8.23.0)
+        version: 2.0.0-beta.87(@effect/platform-node@4.1.4(effect@4.2.1)(redis@6.3.1))(effect@4.2.1)(ws@8.23.0)
 
 packages:
 
@@ -200,20 +200,20 @@ packages:
       react-devtools-core:
         optional: true
 
-  '@distilled.cloud/convex@1.0.0-rc.20':
-    resolution: {integrity: sha512-75Jtnbfg+y6D0W9TPiOjWpaPc7hJoedn3wZFx3DAk/i6k2KHMoGqhWhcssYBcxcgGtpmh/IgL/xHlBXL5ziFhg==}
+  '@distilled.cloud/convex@1.0.0-rc.24':
+    resolution: {integrity: sha512-c+Eu2/Gi9W2t2dTmaJiWr54IMYBlzp3olkZ/9EPZDutwc667RY0QQ1tEJTGmLSb/FXg8E28LrtKHnTFnj+13vw==}
     peerDependencies:
-      effect: ^4.1.2
+      effect: ~4.2.0
 
-  '@distilled.cloud/core@1.0.0-rc.20':
-    resolution: {integrity: sha512-uoZ8W5QhxcSyyM6/XZzRJCKc55FC4fZfXWX2ypx8AOIC4PTOtdyDZ3fswGpVp/SRiC4ua0HYGhAgFA8Ub7Ot5Q==}
+  '@distilled.cloud/core@1.0.0-rc.24':
+    resolution: {integrity: sha512-ysb3aRgsY6k3gcBghyg76njm/Qw6mzrwvbDfAfw6w0x56n5dw2sOxIuYHoNyIZGH2EsGrn/l8JaSKwhd5vozQg==}
     peerDependencies:
-      effect: ^4.1.2
+      effect: ~4.2.0
 
-  '@distilled.cloud/doppler@1.0.0-rc.20':
-    resolution: {integrity: sha512-ER+F76Qdm59D/6R7bejxVotmXdEWj89esvz6ztTVviN7Zq6dkSrU7y6KicNO1KnPF8qVbWL46luKeNmYHNZbBA==}
+  '@distilled.cloud/doppler@1.0.0-rc.24':
+    resolution: {integrity: sha512-kry7nM5U8oR5457DfD681ctPeht92rHcWKkHXig0pWSRzghlFb7ckmQdtbfjRJ6fO/401796PSHZYamkjlCevw==}
     peerDependencies:
-      effect: ^4.1.2
+      effect: ~4.2.0
 
   '@effect/platform-node-shared@4.1.4':
     resolution: {integrity: sha512-DWdfphHGOFJNj/mYadgpT3jIm8aRXDcPrQiGXFBH4p2H4XmA7iYMrPsI8NxVgZ7kNX0q1+FGJZJama0tINHRAg==}
@@ -401,8 +401,8 @@ packages:
     resolution: {integrity: sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==}
     engines: {node: '>= 20.19.0'}
 
-  effect@4.1.4:
-    resolution: {integrity: sha512-Tgrv/9FN+TZYyOn8XSli+fVqAfwDrDAkiX5Uu9vztINb675VTQdhD0gWI5Kzvhlh9QqzjZvw72iugqw5pwoghQ==}
+  effect@4.2.1:
+    resolution: {integrity: sha512-8iAVVp7ERkoZ/UnvdLryTMv84qJZTdcBHDJgKuPWsfZNrIvcE+otuWtFeEXvobvCmJqoJ++V18Va7ZjNbF2+xw==}
 
   fdir@6.5.0:
     resolution: {integrity: sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==}
@@ -473,33 +473,33 @@ snapshots:
 
   '@alchemy.run/sigil@0.1.0-alpha.4': {}
 
-  '@distilled.cloud/convex@1.0.0-rc.20(effect@4.1.4)':
+  '@distilled.cloud/convex@1.0.0-rc.24(effect@4.2.1)':
     dependencies:
-      '@distilled.cloud/core': 1.0.0-rc.20(effect@4.1.4)
-      effect: 4.1.4
+      '@distilled.cloud/core': 1.0.0-rc.24(effect@4.2.1)
+      effect: 4.2.1
 
-  '@distilled.cloud/core@1.0.0-rc.20(effect@4.1.4)':
+  '@distilled.cloud/core@1.0.0-rc.24(effect@4.2.1)':
     dependencies:
-      effect: 4.1.4
+      effect: 4.2.1
 
-  '@distilled.cloud/doppler@1.0.0-rc.20(effect@4.1.4)':
+  '@distilled.cloud/doppler@1.0.0-rc.24(effect@4.2.1)':
     dependencies:
-      '@distilled.cloud/core': 1.0.0-rc.20(effect@4.1.4)
-      effect: 4.1.4
+      '@distilled.cloud/core': 1.0.0-rc.24(effect@4.2.1)
+      effect: 4.2.1
 
-  '@effect/platform-node-shared@4.1.4(effect@4.1.4)':
+  '@effect/platform-node-shared@4.1.4(effect@4.2.1)':
     dependencies:
       '@types/ws': 8.18.2
-      effect: 4.1.4
+      effect: 4.2.1
       ws: 8.23.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.3.1)':
+  '@effect/platform-node@4.1.4(effect@4.2.1)(redis@6.3.1)':
     dependencies:
-      '@effect/platform-node-shared': 4.1.4(effect@4.1.4)
-      effect: 4.1.4
+      '@effect/platform-node-shared': 4.1.4(effect@4.2.1)
+      effect: 4.2.1
       redis: 6.3.1
       undici: 8.12.4
     transitivePeerDependencies:
@@ -581,12 +581,12 @@ snapshots:
     dependencies:
       '@types/node': 26.6.6
 
-  alchemy@2.0.0-beta.87(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.3.1))(effect@4.1.4)(ws@8.23.0):
+  alchemy@2.0.0-beta.87(@effect/platform-node@4.1.4(effect@4.2.1)(redis@6.3.1))(effect@4.2.1)(ws@8.23.0):
     dependencies:
       '@alchemy.run/node-utils': 2.0.0-beta.87
       '@alchemy.run/sigil': 0.1.0-alpha.4
       capnweb: 0.12.0
-      effect: 4.1.4
+      effect: 4.2.1
       fflate: 0.8.3
       pathe: 2.0.3
       picomatch: 4.0.7
@@ -594,7 +594,7 @@ snapshots:
       tinyglobby: 0.2.17
       yaml: 2.9.1
     optionalDependencies:
-      '@effect/platform-node': 4.1.4(effect@4.1.4)(redis@6.3.1)
+      '@effect/platform-node': 4.1.4(effect@4.2.1)(redis@6.3.1)
       ws: 8.23.0
     transitivePeerDependencies:
       - '@types/react'
@@ -606,7 +606,7 @@ snapshots:
     dependencies:
       readdirp: 5.1.1
 
-  effect@4.1.4: {}
+  effect@4.2.1: {}
 
   fdir@6.5.0(picomatch@4.0.7):
     optionalDependencies:
