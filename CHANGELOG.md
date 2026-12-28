@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.13](https://github.com/FantasticDevHQ/convex-env-sync/compare/v0.1.12...v0.1.13) (2026-12-28)
+
+
+### Continuous Integration
+
+* **deps:** bump the github-actions group across 1 directory with 3 updates ([#39](https://github.com/FantasticDevHQ/convex-env-sync/issues/39)) ([54bfe00](https://github.com/FantasticDevHQ/convex-env-sync/commit/54bfe0039abfea642d604ccfd3f52adbeaf886fd))
+
 ## [0.1.12](https://github.com/FantasticDevHQ/convex-env-sync/compare/v0.1.11...v0.1.12) (2026-12-28)
 
 
