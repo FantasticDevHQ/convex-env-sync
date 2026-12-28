@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.11](https://github.com/FantasticDevHQ/convex-env-sync/compare/v0.1.10...v0.1.11) (2026-12-25)
+
+
+### Continuous Integration
+
+* **runners:** switch public OSS workflows to ubuntu-24.04 and add CI guardrails ([#37](https://github.com/FantasticDevHQ/convex-env-sync/issues/37)) ([0b1063a](https://github.com/FantasticDevHQ/convex-env-sync/commit/0b1063a0a6e0e212f26ad07b9b365682750bc6eb))
+
 ## [0.1.10](https://github.com/FantasticDevHQ/convex-env-sync/compare/v0.1.9...v0.1.10) (2026-12-13)
 
 
