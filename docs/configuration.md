@@ -210,7 +210,7 @@ have succeeded even when subsequent verification fails. Re-observe and reconcile
 before retrying; no rollback or atomic compare-and-swap is claimed. Consumers
 must serialize overlapping operations for the same target.
 
-Distilled Convex 1.0.0-rc.20 and Effect 4.1.4 are pinned. Requests disable retries
+Distilled Convex 1.0.0-rc.24 and Effect 4.2.1 are pinned. Requests disable retries
 and caching, reject redirects and time out after 30 seconds. Errors are sanitized
 without SDK causes. Tests use synthetic HTTP responses through the real SDK,
 including two simulated local targets. Independent consumer acceptance has

@@ -45,7 +45,7 @@ credentials, test logs or acceptance evidence to this source repository.
 
 Internal files are not public package imports. Root, source, writer and CLI
 entrypoints do not import Alchemy. Consumers using `/alchemy` must install the
-optional peer `alchemy@2.0.0-beta.87`. Tests use that exact version; compatibility
+optional peer `alchemy@2.0.0-beta.88`. Tests use that exact version; compatibility
 with other versions has not been established. The Infisical adapter accepts an
 existing client and does not install its SDK.
 

@@ -1,7 +1,7 @@
 # Optional Alchemy integration
 
 The `@fantastic.dev/convex-env-sync/alchemy` adapter is verified
-against Alchemy 2.0.0-beta.87 with Effect 4.1.4. Alchemy is an optional peer, so
+against Alchemy 2.0.0-beta.88 with Effect 4.2.1. Alchemy is an optional peer, so
 standalone CLI and JavaScript consumers do not need it. Use this adapter only
 when you want an existing Alchemy stack to apply environment sync. The [CLI](cli.md) shares the pipeline. See [package installation](package.md).
 
@@ -85,7 +85,7 @@ redacted writer result and ownership metadata. Unsafe extra configuration fields
 are rejected before state serialization. Moving existing ownership to another
 target fails; use a separate logical resource for a different destination.
 
-Alchemy 2.0.0-beta.87's `StateEncoding.encodeState` writes the inner value of an
+Alchemy 2.0.0-beta.88's `StateEncoding.encodeState` writes the inner value of an
 Effect `Redacted` wrapper. Such a wrapper is not an encrypted-state strategy.
 The adapter therefore never passes secret-bearing values as resource props or
 attributes. Tests inspect the actual encoder output for every state write, as

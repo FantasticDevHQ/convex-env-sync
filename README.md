@@ -113,7 +113,7 @@ The package has no built-in watcher, polling schedule or webhook handler. Run th
 
 ## Optional Alchemy integration
 
-If your application already uses Alchemy, install the documented peer `alchemy@2.0.0-beta.87` and import `Sync` and `syncProvider` from `@fantastic.dev/convex-env-sync/alchemy`. Register the provider in your stack and add a sync resource with explicit stage mappings. Each Alchemy apply invokes the same engine with fresh source reads. Resources that require these values during initialization must depend on the sync's `verified` output.
+If your application already uses Alchemy, install the documented peer `alchemy@2.0.0-beta.88` and import `Sync` and `syncProvider` from `@fantastic.dev/convex-env-sync/alchemy`. Register the provider in your stack and add a sync resource with explicit stage mappings. Each Alchemy apply invokes the same engine with fresh source reads. Resources that require these values during initialization must depend on the sync's `verified` output.
 
 Only the `/alchemy` entrypoint requires Alchemy. Compatibility with other Alchemy versions is unverified. See the [optional Alchemy integration guide](docs/alchemy.md) for the stack example and dependency ordering.
 
