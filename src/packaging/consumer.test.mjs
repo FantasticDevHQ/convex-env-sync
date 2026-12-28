@@ -98,7 +98,7 @@ for (const [suffix, names] of Object.entries(${JSON.stringify(entries)})) {
   });
 
   await t.test('Alchemy entrypoint imports when the documented peer is installed', async () => {
-    await run('pnpm', ['add', '--offline', '--ignore-scripts', 'alchemy@2.0.0-beta.87', '--config.auto-install-peers=false'], consumer);
+    await run('pnpm', ['add', '--offline', '--ignore-scripts', 'alchemy@2.0.0-beta.88', '--config.auto-install-peers=false'], consumer);
     await verifyImports({ '/alchemy': entrypoints['/alchemy'] });
   });
 });
