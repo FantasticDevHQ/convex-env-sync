@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.14](https://github.com/FantasticDevHQ/convex-env-sync/compare/v0.1.13...v0.1.14) (2026-12-28)
+
+
+### Maintenance
+
+* **deps:** bump the development-dependencies group across 1 directory with 2 updates ([#41](https://github.com/FantasticDevHQ/convex-env-sync/issues/41)) ([e8683d8](https://github.com/FantasticDevHQ/convex-env-sync/commit/e8683d8c9d98705c0523e897bbff3607a436c0bd))
+
 ## [0.1.13](https://github.com/FantasticDevHQ/convex-env-sync/compare/v0.1.12...v0.1.13) (2026-12-28)
 
 
